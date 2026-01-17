@@ -1,0 +1,11 @@
+.vscode
+.DS_Store
+.nvimlog
+*.swp
+.zed
+__pycache__
+ignore*
+/rps
+/rps-test-set
+*.pdf
+*.ckpt
